@@ -1,9 +1,0 @@
-{
-  "redirects": [
-    {
-      "source": "/(.*)",
-      "destination": "https://malcolm2024.vercel.app",
-      "permanent": true
-    }
-  ]
-}
